@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title: "Audiosync | Low-Latency Real-time Audio Sync",
   description: "Synchronize audio playing from a host laptop to multiple receivers in real-time with ultra-low latency.",
   other: {
-    "zap-site-verification": "zap-verify-f52e9329-564a-4a9e-b080-fef7d02a952f",
+    "zap-site-verification": "zap-verify-17b737af-016b-499b-a87b-49e56271eb9b",
     "owner-email": "akkr1440@gmail.com",
   },
 };
